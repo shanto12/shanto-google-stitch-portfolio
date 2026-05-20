@@ -1,7 +1,15 @@
 {
   "slug": "shanto-google-stitch-portfolio",
   "title": "Shanto Mathew Google Stitch Portfolio",
-  "status": "local-ready",
+  "status": "production-verified",
+  "productionUrl": "https://shanto-google-stitch-portfolio.netlify.app",
+  "repoUrl": "https://github.com/shanto12/shanto-google-stitch-portfolio",
+  "netlify": {
+    "siteId": "d280e0dc-cb5f-4fa4-82c4-ce32c5d7a909",
+    "siteName": "shanto-google-stitch-portfolio",
+    "productionDeployId": "6a0e42386d7ad145d6807828",
+    "verifiedAtCentral": "2026-05-20 06:38 PM CDT"
+  },
   "publicSafe": true,
   "persona": "Recruiters and hiring teams evaluating AI security automation and agentic AI product execution.",
   "stack": ["Vite", "React", "TypeScript", "Netlify Functions", "Vitest", "Playwright"],

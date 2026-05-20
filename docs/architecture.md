@@ -32,7 +32,7 @@ flowchart LR
 ## Deployment
 
 - `netlify.toml` publishes `dist`, maps `/api/health` and `/api/contact`, and sets security headers.
-- `npm run verify:production` is intentionally production-oriented and should run after parent deployment.
+- `npm run verify:production` is production-oriented and passed against `https://shanto-google-stitch-portfolio.netlify.app` after Netlify deployment.
 
 ## Failure Modes
 
