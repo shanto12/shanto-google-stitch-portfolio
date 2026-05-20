@@ -1,0 +1,42 @@
+{
+  "slug": "shanto-google-stitch-portfolio",
+  "title": "Shanto Mathew Google Stitch Portfolio",
+  "status": "local-ready",
+  "publicSafe": true,
+  "persona": "Recruiters and hiring teams evaluating AI security automation and agentic AI product execution.",
+  "stack": ["Vite", "React", "TypeScript", "Netlify Functions", "Vitest", "Playwright"],
+  "routes": ["/", "/api/health", "/api/contact"],
+  "contentBoundaries": {
+    "included": [
+      "Name, metro area, role positioning, public-safe achievements, skill taxonomy, and public Netlify demo links."
+    ],
+    "excluded": [
+      "Phone number",
+      "Exact address",
+      "DOB",
+      "Identity documents",
+      "Private recruiter details",
+      "Compensation",
+      "API keys",
+      "Client-sensitive details"
+    ]
+  },
+  "requiredScripts": {
+    "verify": "npm run verify",
+    "verifyRelease": "npm run verify:release",
+    "verifyProduction": "npm run verify:production",
+    "productionAudit": "npm run audit:prod",
+    "productionE2E": "npm run e2e:prod"
+  },
+  "demoLinks": [
+    "https://security-ops-playbook-analyzer.netlify.app/",
+    "https://grok-medical-frontdesk.netlify.app/",
+    "https://grok-experience-navigator.netlify.app/",
+    "https://nocturne-ai-hotel.netlify.app/",
+    "https://y22-ai-sales-roleplay.netlify.app/",
+    "https://elevenlabs-forward-deployed-engineer.netlify.app/",
+    "https://vapi-pilot-command-center.netlify.app/",
+    "https://gp-agentic-revenue-ops.netlify.app/",
+    "https://flux-atlas-demo.netlify.app/"
+  ]
+}
